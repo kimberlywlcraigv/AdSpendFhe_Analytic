@@ -1,0 +1,3 @@
+# shared
+
+Auto generated file.
